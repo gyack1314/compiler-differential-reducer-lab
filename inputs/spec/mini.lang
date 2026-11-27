@@ -1,0 +1,5 @@
+grammar: module := { declaration }
+declaration := let IDENT = expr | fn IDENT(IDENT) = expr | import STRING
+expr := NUMBER | IDENT | expr + expr | call IDENT(expr)
+types: NUMBER is Int; addition and call require Int
+observations: accept, diagnostics(category, span), value, trace

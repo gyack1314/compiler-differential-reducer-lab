@@ -1,0 +1,23 @@
+{
+  "alpha": {
+    "command": [
+      "python3",
+      "fixtures/compiler_alpha.py"
+    ],
+    "timeout_ms": 800,
+    "normalize": [
+      "temp_paths"
+    ]
+  },
+  "beta": {
+    "command": [
+      "python3",
+      "fixtures/compiler_beta.py"
+    ],
+    "timeout_ms": 800,
+    "normalize": [
+      "temp_paths",
+      "diagnostic_order"
+    ]
+  }
+}

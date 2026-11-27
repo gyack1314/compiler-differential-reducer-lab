@@ -1,0 +1,3 @@
+import "lib.mini"
+let 测量 = inc(2)
+let result = 测量 + 1

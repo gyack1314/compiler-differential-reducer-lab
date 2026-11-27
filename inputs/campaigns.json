@@ -1,0 +1,15 @@
+[
+  {
+    "id": "c1",
+    "spec": "spec/mini.lang",
+    "tools": [
+      "alpha",
+      "beta"
+    ],
+    "seeds": [
+      "corpus/main.mini",
+      "corpus/invalid.mini"
+    ],
+    "state": "new"
+  }
+]
